@@ -1,0 +1,26 @@
+.nav-tabs-container {
+  display: flex;
+  justify-content: center;
+  padding-left: 0;
+  list-style-type: none;
+  margin-bottom: 30px;
+  gap: 40px;
+}
+
+.tab-item {
+  cursor: pointer;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 20px;
+  border-bottom: 3px solid transparent;
+  padding-bottom: 10px;
+}
+
+.tab-item:hover {
+  color: #fec653;
+}
+
+.tab-item.active {
+  color: #fec653;
+  border-bottom: 3px solid #fec653;
+}
